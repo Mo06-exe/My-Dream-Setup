@@ -1,0 +1,133 @@
+body {
+    margin: 0 auto;
+    padding: 0;
+    background-color: black;
+    color: white;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    background-attachment: fixed;
+}
+
+header {
+    width: 100vw;
+    height: 10vh;
+    margin: 0 auto;
+    padding: 0;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), transparent);
+}
+
+header>h1 {
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.main-content {
+    margin: 20px;
+}
+
+.intro {
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    background-size: cover;
+    width: 95vw;
+    height: 80vh;
+    padding: 100px;
+    left: 0;
+    right: 0;
+    color: rgb(66, 63, 63);
+    border-radius: 30px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    justify-content: center;
+    vertical-align: center;
+    transform: scale(1);
+    transition-duration: 0.8s;
+
+}
+
+.intro>h2 {
+    text-align: center;
+}
+
+.intro:hover {
+    color: white;
+    opacity: 1;
+    transform: scale(1.01);
+    transition-duration: 0.8s;
+}
+
+.globe {
+    display: block;
+    margin: 0 auto;
+    height: 400px;
+    width: 400px;
+    transition-duration: 1s;
+    background-color: black;
+    opacity: 0.5;
+    border-radius: 50%;
+}
+
+.setup-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    background-size: cover;
+    width: 95vw;
+    height: 80vh;
+    padding: 100px;
+    left: 0;
+    right: 0;
+    color: rgb(66, 63, 63);
+    border-radius: 30px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    justify-content: center;
+    vertical-align: center;
+    transform: scale(1);
+    transition-duration: 0.8s;
+    box-sizing: border-box;
+}
+
+.setup-section.alt {
+    flex-direction: row-reverse;
+}
+
+.setup-section .text {
+    flex: 1;
+}
+
+.setup-section .image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.setup-section .image img {
+    max-width: 100%;
+    height: auto;
+    opacity: 0.6;
+    justify-content: center;
+    border-radius: 30px;
+    border: 0 solid transparent;
+}
+
+.setup-section:hover .image img {
+    opacity: 1;
+    transform: scale(1.02);
+    border: 3.5px solid cyan;
+    transition-duration: 0.8s;
+} 
+.setup-section:hover {
+    color: white;
+    opacity: 1;
+    transform: scale(1.01);
+    transition-duration: 0.8s;
+}
